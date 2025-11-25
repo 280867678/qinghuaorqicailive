@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Gradle: ./app/libs/glide.jar">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/app/libs/glide.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

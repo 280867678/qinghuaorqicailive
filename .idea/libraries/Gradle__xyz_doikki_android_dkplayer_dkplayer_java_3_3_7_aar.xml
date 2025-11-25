@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: xyz.doikki.android.dkplayer:dkplayer-java:3.3.7@aar">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/147173cb9dd239b84b05be9481600383/transformed/jetified-dkplayer-java-3.3.7/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/147173cb9dd239b84b05be9481600383/transformed/jetified-dkplayer-java-3.3.7/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/147173cb9dd239b84b05be9481600383/transformed/jetified-dkplayer-java-3.3.7/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/xyz.doikki.android.dkplayer/dkplayer-java/3.3.7/ff175a95273b4ac23bf991fde130f83b0199181e/dkplayer-java-3.3.7-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

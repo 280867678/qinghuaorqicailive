@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: xyz.doikki.android.dkplayer:player-exo:3.3.7@aar">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/e58780e31a076c36bb93a4c1aec352f3/transformed/jetified-player-exo-3.3.7/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/e58780e31a076c36bb93a4c1aec352f3/transformed/jetified-player-exo-3.3.7/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/e58780e31a076c36bb93a4c1aec352f3/transformed/jetified-player-exo-3.3.7/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/xyz.doikki.android.dkplayer/player-exo/3.3.7/9276eaa64b6a240d65e7be5967730f1eb2bcb5a3/player-exo-3.3.7-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

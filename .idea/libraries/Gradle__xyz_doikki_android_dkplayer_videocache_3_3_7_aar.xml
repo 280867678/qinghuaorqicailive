@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: xyz.doikki.android.dkplayer:videocache:3.3.7@aar">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/70e81a2a1d9d41b2ecc7bd7f56fd780e/transformed/jetified-videocache-3.3.7/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/70e81a2a1d9d41b2ecc7bd7f56fd780e/transformed/jetified-videocache-3.3.7/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/70e81a2a1d9d41b2ecc7bd7f56fd780e/transformed/jetified-videocache-3.3.7/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/xyz.doikki.android.dkplayer/videocache/3.3.7/6ca2aa4f60bc7f35042c7a983226633f397cce43/videocache-3.3.7-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
